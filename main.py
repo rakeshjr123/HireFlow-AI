@@ -5,7 +5,7 @@
 
 
 def main() -> None:
-    print("Hello from main.py!")
+    print("Hello from main25.py!")
 
 
 if __name__ == "__main__":
